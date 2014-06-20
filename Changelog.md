@@ -1,6 +1,10 @@
 ### Changelog for Namecheap.com WHMCS SSL Plugin for WHMCS
 
 ***
+**Version 1.5.1**
+_Released on Jun 20, 2014_
+
+* Minor fixes related to cron sending empty requests to Namecheap API issue.
 
 **Version 1.5**
 _Released on Dec 16, 2013_
