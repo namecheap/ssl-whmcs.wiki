@@ -1,6 +1,19 @@
 ### Changelog for Namecheap.com WHMCS SSL Plugin for WHMCS
 
-***
+**Version 1.6.1**
+_Released on Jul 25, 2014_
+* Small fixes related to PHP 5.4 Strict Standards warnings.
+
+**Version 1.6.0**
+_Released on Jul 23, 2014_
+* Added MySQL wrapper, improved security for DBMS work.
+* Changed RapidSSL/GeoTrust/Thawte/Symantec reissue procedure: Now, administrative information and emails cannot be edited, due to restrictions from the Certificate Authority.
+* Added revocation functionality.
+* Performed partial code refactoring.
+* Fixed error involving inability to use multi-domain certificates without setting up configurable options.
+* Added fix for hook sending empty requests in case of mySQL server malfunction.
+* Minor fixes
+
 **Version 1.5.1**
 _Released on Jun 20, 2014_
 
