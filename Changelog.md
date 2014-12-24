@@ -5,7 +5,7 @@ _Released on December 15, 2014_
 
 - Fixed Multi-domain SSL addon charge and synchronization with SSL module. More details can be found in this [knowledgebase article](https://www.namecheap.com/support/knowledgebase/article.aspx/9444/2196/whmcs-ssl-module-bug). 
 - Fixed default number of addon domains for Comodo EV Multi Domain SSL and Multi Domain SSL to 3.
-- Fixed approver email resending for GeoTrust DV certificates
+- Fixed approver email resending for GeoTrust DV certificates.
 - Fixed Organization fields for Comodo EV Multi Domain SSL.
 - Fixed issues with Job Title field: Added Job Title to Module Settings and made it required field for Thawte, Symantec and EV GeoTrust certificates.
 - Added 15 seconds timeout was implemented for uploading certificate types.
