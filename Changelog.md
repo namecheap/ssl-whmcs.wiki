@@ -1,5 +1,11 @@
 ### Changelog for Namecheap.com WHMCS SSL Plugin for WHMCS
 
+**Version 1.6.3**
+_Released on December 24, 2014_
+
+- Fixed a bug with Job Title field for Thawte and Symantec certificates
+- Fixed a typo in the lang file
+
 **Version 1.6.2**
 _Released on December 15, 2014_
 
