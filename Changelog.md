@@ -1,6 +1,13 @@
 ### Changelog for Namecheap.com WHMCS SSL Plugin for WHMCS
 
 **Version 1.6.3**
+_Released on November 27, 2015_
+
+-  Removed email and HTTP validation for Symantec OV and EV certificates
+- Added product due date synchronization offset in settings section of addon
+- Simplified domain validation choice for Symantec DV certificates reissue
+
+**Version 1.6.3**
 _Released on December 24, 2014_
 
 - Fixed a bug with Job Title field for Thawte and Symantec certificates
