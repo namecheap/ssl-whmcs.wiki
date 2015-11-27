@@ -1,6 +1,6 @@
 ### Changelog for Namecheap.com WHMCS SSL Plugin for WHMCS
 
-**Version 1.6.3**
+**Version 1.6.4**
 _Released on November 27, 2015_
 
 -  Removed email and HTTP validation for Symantec OV and EV certificates
