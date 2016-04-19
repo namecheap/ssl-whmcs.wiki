@@ -1,5 +1,12 @@
 ### Changelog for Namecheap.com WHMCS SSL Plugin for WHMCS
 
+**Version 1.6.5**
+_Released on March 28, 2016_
+
+- Fixed bug with approver emails for Symantec OV and EV certificates
+- Added notification about latin characters to the first certificate activation page
+- Job/Title set as an obligatory field for Symantec certificates
+
 **Version 1.6.4**
 _Released on November 27, 2015_
 
